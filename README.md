@@ -1,21 +1,15 @@
 # NARP NEXUS Official Publications
-# NARP NEXUS
 
 ### Independent Conceptual Research & Technical Specifications
 ### الأبحاث المفاهيمية المستقلة والمواصفات التقنية
-
 [Official Website — الموقع الرسمي](https://narpnexus.com)
-
 ---
-
 | English | العربية |
 | :--- | ---: |
 | **ABOUT NARP NEXUS** | **التعريف بالمشروع** |
 | NARP NEXUS is an independent research initiative specializing in artificial intelligence, human–AI interaction, cognitive architectures, and the governance of intelligent systems. | مشروع بحثي مستقل متخصص في الذكاء الاصطناعي، وهندسة التفاعل بين الإنسان والذكاء الاصطناعي، والمعماريات المعرفية، وحوكمة الأنظمة الذكية. |
 | The initiative bridges conceptual research and engineering practice through the development of research frameworks and preliminary technical specifications. | يسعى المشروع إلى بناء جسر بين البحث المفاهيمي والتطبيق الهندسي من خلال تطوير الأطر البحثية والمواصفات التقنية الأولية. |
-
 ---
-
 ## Research Domains — المجالات البحثية
 
 | English | العربية |
