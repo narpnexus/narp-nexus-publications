@@ -74,6 +74,16 @@
 
 ---
 
+<!-- NARP_NEXUS_INDEX_START -->
+## Publications Index — فهرس المنشورات الموحّد
+
+| # | Research Paper / الورقة البحثية | Conceptual Insight / الرؤية المفاهيمية | Technical Spec Ticket / تذكرة المواصفات | GitHub / النشرة |
+| :---: | :--- | :--- | :--- | :---: |
+| **001** | [FaceCode: A Universal Protocol for Facial Identity Governance in AI Imagery](https://narpnexus.com/en/research/facecode-a-universal-protocol-for-facial-identity-governance-in-ai-imagery)<br>[فيس كود: بروتوكول عالمي لحوكمة هوية الوجه في توليد الصور](https://narpnexus.com/ar/research/%D9%81%D9%8A%D8%B3-%D9%83%D9%88%D8%AF-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84-%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%AC%D9%87-%D9%81%D9%8A-%D8%AA%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B5%D9%88%D8%B1) | [Why FaceCode Treats a Superstar and a Stranger Identically](https://narpnexus.com/en/projects/why-facecode-treats-a-superstar-and-a-stranger-identically)<br>[لماذا بُني فيس كود ليتساوى فيه النجم والمجهول؟](https://narpnexus.com/ar/projects/%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%A8%D9%8F%D9%86%D9%8A-%D9%81%D9%8A%D8%B3-%D9%83%D9%88%D8%AF-%D9%84%D9%8A%D8%AA%D8%B3%D8%A7%D9%88%D9%89-%D9%81%D9%8A%D9%87-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D9%88%D8%A7%D9%84%D9%85%D8%AC%D9%87%D9%88%D9%84%D8%9F) | [TST-001 — FaceCode: A Universal Protocol for Facial Identity Governance in AI Imagery](https://narpnexus.com/en/spec-tickets/tst-001-facecode-v2)<br>[TST-001 — فيس كود: بروتوكول عالمي لحوكمة هوية الوجه في توليد الصور](https://narpnexus.com/ar/spec-tickets/tst-001-facecode-v2) | [Publication #001](https://github.com/narpnexus/narp-nexus-publications/releases/tag/narp-nexus-001) |
+
+---
+<!-- NARP_NEXUS_INDEX_END -->
+
 ## Official Platform — المنصة الرسمية
 
 | English | العربية |
