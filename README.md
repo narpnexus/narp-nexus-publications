@@ -23,9 +23,7 @@ The initiative bridges conceptual research and engineering practice through the 
 ---
 
 <!-- NARP_NEXUS_INDEX_START -->
-## Publications Index (001 — 039)
-
-Each unified entry opens a clean English page containing the **Conceptual Research Paper**, its linked **Conceptual Insight**, and its linked **Technical Spec Ticket**.
+## Publications Index
 
 | # | Unified Publication | Research Paper | Conceptual Insight | Spec Ticket | Release |
 | :---: | :--- | :---: | :---: | :---: | :---: |
@@ -68,6 +66,7 @@ Each unified entry opens a clean English page containing the **Conceptual Resear
 | **037** | [Mutual Interactional Erosion in Multi Turn Human AI Task Episodes A Falsifiable Dynamic Extension of Grounding and Repair Theory](en/037.md) | [Paper](https://narpnexus.com/en/research/mutual-interactional-erosion-in-multi-turn-human-ai-task-episodes-a-falsifiable-dynamic-extension-of-grounding-and-repair-theory) | [Insight](https://narpnexus.com/en/projects/the-ability-of-collaboration-to-preserve-the-conditions-of-its-own-success) | [Spec Ticket](https://narpnexus.com/en/spec-tickets/tst-037-v3) | [#037](https://github.com/narpnexus/narp-nexus-publications/releases/tag/narp-nexus-037) |
 | **038** | [Multi-Path Explanatory Learning in Artificial Intelligence Models Subtitle Toward Learning the Structure of Diversity in Paths to Knowledge, Rather Than the Final Answer Alone](en/038.md) | [Paper](https://narpnexus.com/en/research/multi-path-explanatory-learning-in-artificial-intelligence-models-subtitle-toward-learning-the-structure-of-diversity-in-paths-to-knowledge-rather-than-the-final-answer-alone) | [Insight](https://narpnexus.com/en/projects/when-the-relations-between-paths-become-knowledge) | [Spec Ticket](https://narpnexus.com/en/spec-tickets/tst-038-v3) | [#038](https://github.com/narpnexus/narp-nexus-publications/releases/tag/narp-nexus-038) |
 | **039** | [On Demand Expertise in Artificial Intelligence Systems Toward a Specialized Knowledge Layer Activated by Humans to Mature High Value Problems](en/039.md) | [Paper](https://narpnexus.com/en/research/on-demand-expertise-in-artificial-intelligence-systems-toward-a-specialized-knowledge-layer-activated-by-humans-to-mature-high-value-problems) | [Insight](https://narpnexus.com/en/projects/on-demand-expertise-in-artificial-intelligence-systems-toward-a-specialized-knowledge-layer-activated-by-humans-to-mature-high-value-problems) | [Spec Ticket](https://narpnexus.com/en/spec-tickets/tst-039-v3) | [#039](https://github.com/narpnexus/narp-nexus-publications/releases/tag/narp-nexus-039) |
+| **040** | [Personal Memory Between Growth and Invalidation Toward a Protocol for Governing Derived Inference](en/040.md) | [Paper](https://narpnexus.com/en/research/personal-memory-between-growth-and-invalidation-toward-a-protocol-for-governing-derived-inference) | [Insight](https://narpnexus.com/en/projects/when-forgetting-becomes-a-form-of-authority) | [Spec Ticket](https://narpnexus.com/en/spec-tickets/tst-040-v3) | [#040](https://github.com/narpnexus/narp-nexus-publications/releases/tag/narp-nexus-040) |
 <!-- NARP_NEXUS_INDEX_END -->
 
 ---
